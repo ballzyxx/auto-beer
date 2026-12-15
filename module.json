@@ -1,0 +1,16 @@
+{
+    "disableAutoUpdate": false,
+    "name": "auto-beer",
+    "author": "FrostSigil",
+    "description": "Auto use beer in boost or use skill.",
+    "options": {
+        "niceName": "Auto Beer",
+        "settingsVersion": 2,
+        "settingsFile": "config.json",
+        "settingsMigrator": "settings_migrator.js",
+        "reloadable": true
+    },
+    "servers": [
+        "https://raw.githubusercontent.com/ballzyxx/auto-beer/main/"
+    ]
+}
